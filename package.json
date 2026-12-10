@@ -7,7 +7,7 @@
     },
     "devDependencies": {
         "esbuild": "^0.28",
-        "firebase": "^13.2",
-        "firebase-tools": "15.35.0"
+        "firebase": "^13.4",
+        "firebase-tools": "15.38.0"
     }
 }
